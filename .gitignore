@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/sbdb_raw.json
+.vercel/
+.DS_Store
